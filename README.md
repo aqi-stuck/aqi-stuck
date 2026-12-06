@@ -10,7 +10,7 @@ I’m currently a 3-year AI student. <br>I have a strong passion for Blockchain 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=aqi-stuck&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=aqi-stuck&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=aqi-stuck&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact&exclude_repo=your-portfolio)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=aqi-stuck&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact&exclude_repo=Portfolio)
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=aqi-stuck&theme=dark&no-frame=false&no-bg=false&margin-w=4)
 
