@@ -15,4 +15,4 @@ I’m currently a 3-year AI student. <br>I have a strong passion for Blockchain 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=aqi-stuck&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=aqi-stuck&limit=5&theme=dark&combine_all_yearly_contributions=true&exclude=aqi-stuck/aqi-stuck,aqi-stuck/Portfolio)
