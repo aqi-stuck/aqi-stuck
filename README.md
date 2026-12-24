@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m currently a 3-year AI student. <br>I have a strong passion for Blockchain ✨, programming 💻, and DevOps ⚛️ (I like connecting things and building new ones).<br><br>I am actively learning and working on projects in Machine Learning and AI/LLMs (RAG) 🤖, MLOps ⚙️, Kubernetes ☸️, Blockchain Development ✨, Convolutional Neural Networks (CNNs) 🧠, model training 🏋️‍♂️, MCP, and API development 🔗. I love tackling challenging problems and continuously expanding my technical skills 🚀.<br><br>
+I’m currently a 3-year AI undergrad. <br>I have a strong passion for Blockchain ✨, programming 💻, and DevOps ⚛️ (I like connecting things and building new ones).<br><br>I am actively learning and working on projects in Machine Learning and AI/LLMs (RAG) 🤖, MLOps ⚙️, Kubernetes ☸️, Blockchain Development ✨, Convolutional Neural Networks (CNNs) 🧠, model training 🏋️‍♂️, MCP, and API development 🔗. I love tackling challenging problems and continuously expanding my technical skills 🚀.<br><br>
 
 
 ## 🌐 Socials:
